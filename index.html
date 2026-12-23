@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login and Signup Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <!-- LOGIN PAGE -->
+        <section class="form-box login-box" id="login">
+
+            <h1>Login</h1>
+            <p class="subtitle">Sign in to your account</p>
+
+            <form id="loginForm">
+
+                <div class="input-box">
+                    <span>👤</span>
+                    <input type="text" id="username"
+                        placeholder="Username" required>
+                </div>
+
+                <div class="input-box">
+                    <span>🔒</span>
+                    <input type="password" id="loginPassword"
+                        placeholder="Password" required>
+                    <span class="eye" data-target="loginPassword">👁</span>
+                </div>
+
+                <div class="options">
+                    <label>
+                        <input type="checkbox">
+                        Remember me
+                    </label>
+                    <a href="#" id="forgot">Forgot password?</a>
+                </div>
+
+                <button type="submit">SIGN IN</button>
+
+                <p class="message" id="loginMessage"></p>
+
+            </form>
+
+            <div class="bottom-text">
+                Don't have an account?
+                <a href="#" id="openSignup">Sign up</a>
+            </div>
+
+        </section>
+
+
+        <!-- SIGNUP PAGE -->
+        <section class="form-box signup-box hidden" id="signup">
+
+            <h1>Sign Up</h1>
+            <p class="subtitle">Create your account</p>
+
+            <form id="signupForm">
+
+                <div class="input-box">
+                    <span>👤</span>
+                    <input type="text" id="fullName"
+                        placeholder="Full Name" required>
+                </div>
+
+                <div class="input-box">
+                    <span>📞</span>
+                    <input type="tel" id="phone"
+                        placeholder="Phone Number" required>
+                </div>
+
+                <div class="input-box">
+                    <span>✉️</span>
+                    <input type="email" id="email"
+                        placeholder="Email Address" required>
+                </div>
+
+                <div class="input-box">
+                    <span>🔒</span>
+                    <input type="password" id="password"
+                        placeholder="Password" required>
+                    <span class="eye" data-target="password">👁</span>
+                </div>
+
+                <div class="input-box">
+                    <span>🔒</span>
+                    <input type="password" id="confirmPassword"
+                        placeholder="Confirm Password" required>
+                    <span class="eye" data-target="confirmPassword">👁</span>
+                </div>
+
+                <button type="submit">CREATE ACCOUNT</button>
+
+                <p class="message" id="signupMessage"></p>
+
+            </form>
+
+            <div class="bottom-text">
+                Already have an account?
+                <a href="#" id="openLogin">Login</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
